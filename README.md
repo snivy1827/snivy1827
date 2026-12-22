@@ -1,3 +1,7 @@
+[繁體中文](#traditional-chinese) · [English](#english)
+
+<a id="traditional-chinese"></a>
+
 # 你好，我是小明 👋
 
 醫療產業科技管理研究生，也投入口琴教學與社團工作。
@@ -29,3 +33,41 @@
 在音樂練習與 AI 回顧工具中，我特別在意首次表現、輔助後結果與不確定證據如何呈現，以及使用者能否確認、修正或撤回。測試案例與合成展示的結果，會與真人使用成效分開說明。
 
 各公開作品的安裝需求、授權與版本以對應 repository 的 README 為準。
+
+---
+
+<a id="english"></a>
+
+# Hi, I'm Xiaoming 👋
+
+I'm a graduate student in healthcare industry and technology management. I also teach harmonica and help run student club activities.
+
+I start with real situations, turn needs into practical workflows, and build usable tools through AI-assisted development, integration, and hands-on testing. My current interests include music education, community workflows, and AI applications that let users inspect the evidence behind their results.
+
+## Try the demos
+
+- **[Harp Practice with Noteow](https://forgehacks-harp-practice.bluemelody-harmonica.workers.dev/demo?lang=en)** — Choose a passage, adjust the tempo, try practice exercises, and let AI suggest a next step based on available evidence. No sign-in required; start with a sample score.
+- **[Cloud9 Sound Challenge](https://snivy1827.github.io/cloud9-sound-challenge/)** — Listen to synthesized rhythms, choose the matching beat pattern, and complete a 90-second challenge. No sign-in required; turn on sound to play.
+- **[AURA Care Medicine evidence demo](https://snivy1827.github.io/aura-care-medicine/?lang=en#evaluation)** — Recalculate intervals from public ECG data, inspect comparisons with reference tools, and review resource-classification failure cases. This healthcare support research prototype uses fictional scenarios and does not provide diagnoses.
+
+## Featured public projects
+
+| Project | The problem I'm exploring | Source and demo |
+|---|---|---|
+| **Harp Practice with Noteow** | Learners repeat a passage without knowing what to practice next. Combines scores, tentative note recognition from recordings, and targeted exercises while keeping first attempts, retries after hints, and uncertain evidence visible. | [Source](https://github.com/snivy1827/forgehacks-harp-practice) · [Try it](https://forgehacks-harp-practice.bluemelody-harmonica.workers.dev/demo?lang=en) · [User guide](https://forgehacks-harp-practice.bluemelody-harmonica.workers.dev/forgehacks?lang=en) |
+| **CatchUp Local** | Catch up after stepping away from a gaming livestream. Local vision and speech models summarize captured content, with screenshots and timestamps available for review. | [Source and setup](https://github.com/snivy1827/catchup-twitch-recap) · [Demo video](https://www.youtube.com/watch?v=A1KnAwGcHm4). Requires local installation and suitable hardware. |
+| **ClubFlow AI** | Turns club chats into tasks awaiting confirmation and connects Google Calendar sessions to Discord attendance check-ins, preserving human confirmation and member responses. | [Source and setup](https://github.com/snivy1827/clubflow-ai-submission) · [Demo video](https://share.descript.com/view/YrPHPQpblj6). Requires configuring the connected services. |
+| **Multiplayer Rhythm Guessing Game** | Coordinates players, the host, a projected display, and question management through a shared event workflow with real-time state updates. | [Public showcase source and setup](https://github.com/snivy1827/rhythm-quiz-showcase). Requires running a local Node.js backend. |
+| **n8n News Classification and Discord Routing Showcase** | Classifies public news by rules and retains the reasons behind each decision so the workflow can be inspected. | [Source and offline demo guide](https://github.com/snivy1827/pokemon-news-n8n-showcase). The offline classification example needs no credentials; import it into your own n8n instance. |
+| **Cloud9 Sound Challenge** | A short rhythm game for event booths that is easy to start and lets players review their results. | [Source](https://github.com/snivy1827/cloud9-sound-challenge) · [Play in your browser](https://snivy1827.github.io/cloud9-sound-challenge/) |
+| **AURA Care Medicine** | Explores a voluntary support entry point for hospital staff, making data choices, resource-classification reasoning, and evaluation limitations open to inspection. | [Source and evaluation report](https://github.com/snivy1827/aura-care-medicine) · [Evidence demo](https://snivy1827.github.io/aura-care-medicine/?lang=en#evaluation) |
+
+## How I work
+
+I focus on defining needs, designing product and teaching workflows, deciding feature scope, and testing and iterating through actual use. I develop with AI assistance and document sources, tool responsibilities, verification results, and limitations in the projects.
+
+For music practice and AI recap tools, I pay particular attention to how first attempts, results after assistance, and uncertain evidence are presented, and whether users can confirm, correct, or withdraw them. Results from test cases and synthetic demonstrations are reported separately from outcomes with real users.
+
+For installation requirements, licenses, and version details, please refer to each public repository's README.
+
+[Back to 繁體中文](#traditional-chinese)
